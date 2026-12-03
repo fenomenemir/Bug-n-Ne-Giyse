@@ -1,0 +1,6 @@
+{
+  "name": "Bugün Ne Giysem",
+  "description": "Mahremiyet odaklı kombin paylaşım, değerlendirme ve stil geliştirme platformu.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

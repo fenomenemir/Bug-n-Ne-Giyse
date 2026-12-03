@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4a148c; /* Mürdüm */
+  --color-secondary: #ff7043; /* Mercan */
+  --color-accent: #fbc02d; /* Sıcak altın */
+  --color-bg-dark: #1a237e; /* Gece laciverti */
+  --color-bg-light: #f5f5f5; /* Kırık beyaz */
+}
+
+body {
+  background-color: var(--color-bg-light);
+  color: var(--color-bg-dark);
+}
